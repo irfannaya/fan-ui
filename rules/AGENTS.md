@@ -13,6 +13,7 @@ Before generating or reviewing visual, design-system, or UI/UX work, read the **
 - **Logos, monograms, icons, favicons, brand marks, SVG geometry, optical audits, identity systems:** `logo-brand-craft`
 - **Editorial landing pages, compounding micro-polish, shadcn/composition architecture, View Transitions, grainy gradients, dither skeletons, conversion copy:** `high-taste-frontend`
 - **Faiz Intifada anti-slop UI craft (6 live archetypes: editorial portfolio, B2B/POS SaaS, monochrome tool, dark dev tool, institutional finance; exact tokens, `0.5px` hairlines, embossed buttons, styled dropdowns, dither/grain surfaces, quintic motion):** `faiz-design-craft`
+- **Production CSS transition recipes, polish & motion-token UI generation (`transitions.dev` — 43+ pure CSS `.t-*` patterns with `prefers-reduced-motion`):** `transitions-dev`, `transitions-polish`, `transitions-ui-generation`
 
 ## 2. Hard Anti-Slop Prohibitions (Zero-Tolerance Defaults)
 
