@@ -14,6 +14,7 @@ Before generating or reviewing visual, design-system, or UI/UX work, read the **
 - **Editorial landing pages, compounding micro-polish, shadcn/composition architecture, View Transitions, grainy gradients, dither skeletons, conversion copy:** `high-taste-frontend`
 - **Faiz Intifada anti-slop UI craft (6 live archetypes: editorial portfolio, B2B/POS SaaS, monochrome tool, dark dev tool, institutional finance; exact tokens, `0.5px` hairlines, embossed buttons, styled dropdowns, dither/grain surfaces, quintic motion):** `faiz-design-craft`
 - **Production CSS transition recipes, polish & motion-token UI generation (`transitions.dev` — 43+ pure CSS `.t-*` patterns with `prefers-reduced-motion`):** `transitions-dev`, `transitions-polish`, `transitions-ui-generation`
+- **Targeted UI micro-craft, screen/viewport audits & React/RN best practices:** `viewport-audit`, `color-audit`, `design-process`, `morphing-avatar-menu`, `flat-isometric-motion`, `plus-lighter-text`, `nice-scrollbar`, `scrollbar-gutter`, `sidebar-polish`, `react-best-practices`, `react-native-skills`
 
 ## 2. Hard Anti-Slop Prohibitions (Zero-Tolerance Defaults)
 

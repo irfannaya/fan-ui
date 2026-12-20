@@ -1,14 +1,14 @@
 {
   "name": "fan-ui",
   "displayName": "Fan UI — Design Craft & Anti-Slop",
-  "version": "1.2.0",
-  "description": "Curated anti-slop UI/UX design craft, motion choreography, CSS transition recipes, FigCraft precision engineering, logo craft, and design-interview skills synthesized from Faiz Intifada, Jakub Krehel (better-interface), Emil Kowalski (aiforui.dev), ibelick (ui-skills), Jakub Antalik (transitions.dev), Matt Pocock (grilling), Anti-Slop, Logo Design Skill, and Julian Romli.",
+  "version": "1.3.0",
+  "description": "Complete anti-slop UI/UX design craft, motion choreography, CSS transitions, viewport & color auditing, FigCraft precision engineering, React/React Native UI best practices, logo craft, and design-interview skills pack (24 skills, 428 files).",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Review this UI screen for AI slop and return a ranked Before/After/Why fix table",
-    "Design a distinctive non-generic landing page with tactile micro-interactions, styled dropdowns, and zero layout jank",
+    "Run a multi-viewport and screen color audit on my web app",
+    "Design a distinctive non-generic landing page with tactile micro-interactions, morphing avatar dock, styled dropdowns, and zero layout jank",
     "Grill me on my UI architecture and design decisions before we build",
-    "Polish component transitions with pure CSS .t-* tokens and prefers-reduced-motion guards",
-    "Recreate a full-scroll UI and its interactive hover/click overlays in FigCraft with 1:1 SVG precision"
+    "Polish component transitions with pure CSS .t-* tokens and prefers-reduced-motion guards"
   ]
 }
