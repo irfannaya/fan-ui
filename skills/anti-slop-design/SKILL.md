@@ -28,6 +28,7 @@ Every visual ornament, gradient, blur, animation, badge, card border, or phrase 
 - **Ban Cheap Meta-Labels & Badge Noise:** Avoid eyebrow pills above every single heading (`"NEW"`, `"FEATURE 01"`, `"POWERED BY AI"`).
 - **Eliminate AI Copywriting Tells:** Strip buzzwords (*elevate, empower, unleash, revolutionize, seamless, game-changing, dive into, cutting-edge, tapestry*) and repetitive 3-item rhetorical lists.
 - **Mobile & Real-Human Readiness:** Never assume desktop-only viewports; enforce touch hit areas (`>= 44×44px`), `h-dvh`, `safe-area-inset`, real WCAG AA/AAA contrast, and keyboard/screen-reader semantics.
+- **Approved Default Font Allowlist:** Default typography MUST stay strictly within **`SF Pro` / `SF Sans`**, **`Poppins`**, **`Montserrat`**, **`Inter`**, and **`Paper Mono`** (for mono/codes/prompts). Never substitute other fonts as defaults unless explicitly requested by the user.
 
 ## Deep Reference Library & Tools (Read On Demand)
 
